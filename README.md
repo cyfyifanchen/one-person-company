@@ -446,6 +446,7 @@ https://web.lmarena.ai/leaderboard
 | 工具 | 特点 | 定价 |
 |------|------|------|
 | [Recraft.ai][recraft-link] | 🔥🔥🔥 强烈推荐<br>支持 Logo、图片、MockUp、Banner<br>提供模板和风格定制 | 每天免费 100 次生成额度 |
+| [Ace Data Cloud Studio](https://studio.acedata.cloud/) | 上传产品照生成一张菜单或活动海报初稿，并通过品牌工作台让客户试用 | 生成按用量计费 |
 
 ### 运营设计
 | 工具 | 特点 | 定价 |
